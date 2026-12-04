@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Open Source Activity, Rank: B+</title>
-        <desc id="descId">Total Commits  : 2991, Total PRs: 346, Total PRs Merged: 294</desc>
+        <desc id="descId">Total Commits  : 2997, Total PRs: 346, Total PRs Merged: 297</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 96.85648002326644;
+        stroke-dashoffset: 96.8346133947627;
       }
     }
   
@@ -181,7 +181,7 @@
         x="174.01"
         y="12.5"
         data-testid="prs_merged"
-      >294</text>
+      >297</text>
     </g>
   </g>
     </svg>
