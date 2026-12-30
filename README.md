@@ -56,7 +56,7 @@ administration, and developer tooling.
 | [**kDrive Desktop**](https://github.com/Infomaniak/desktop-kDrive) | Cross-platform synchronization client for Infomaniak's collaborative cloud. | C++ · Qt/QML · Linux |
 | [**Matomo SDK for Qt**](https://github.com/Infomaniak/matomo-sdk-qt) | Client SDK for the Matomo Tracking API. | C++ · Qt |
 | [**rdap-tui**](https://github.com/R-Gld/rdap-tui) | Secure terminal client for the Registration Data Access Protocol. | C++20 |
-| [**Rika Firenet Unofficial App**](https://github.com/R-Gld/RikaFirenetUnofficialApp) | Application for remotely controlling and monitoring RIKA stoves, with smart notifications, an Android widget, and multilingual support. | Dart · Flutter |
+| [**Rika Firenet Unofficial**](https://github.com/R-Gld/android-RikaFirenetUnofficial) | Native Android app for controlling and monitoring RIKA stoves, with notifications, a home screen widget, and local history. | Kotlin · Jetpack Compose |
 
 ## GitHub activity
 
